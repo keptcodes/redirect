@@ -1,0 +1,20 @@
+{
+  // The redirect service. Tiny, rarely deployed, independent of the website.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kept-redirect",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "routes": [{ "pattern": "go.keptcodes.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  // No request logs: scanners' IP addresses and user agents are never recorded.
+  "observability": { "enabled": false },
+  "send_metrics": false,
+  "kv_namespaces": [
+    // Create a KV namespace and a D1 database, then put their ids here
+    { "binding": "CODES", "id": "<your KV namespace id>" }
+  ],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "keptcodes", "database_id": "<your D1 database id>" }
+  ]
+}

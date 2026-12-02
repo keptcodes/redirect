@@ -1,0 +1,7 @@
+{
+  // Bindings for tests only: local, in-memory D1 + KV via getPlatformProxy.
+  "name": "redirect-test",
+  "compatibility_date": "2026-11-01",
+  "kv_namespaces": [{ "binding": "CODES", "id": "test-codes" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "redirect-test", "database_id": "test-db" }]
+}
