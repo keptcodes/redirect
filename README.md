@@ -7,13 +7,6 @@ We publish it so anyone can check the promise in our
 [terms](https://keptcodes.com/terms#promise): **if a customer stops paying, every code they made
 keeps working, pointed at its last destination, with no ads and no "expired" page.**
 
-## You scanned a code from a cancelled plan
-
-If a QR code on keptcodes.com brought you here: that code belongs to our demo account, whose paid
-plan has been cancelled. It still works, which is the whole point. The live status (plan
-cancelled, code still redirecting) is shown next to the code on
-[keptcodes.com/pricing](https://keptcodes.com/pricing).
-
 ## How to check the promise in this code
 
 - A scan reads **one record** from Workers KV: `{ "u": "<destination>", "s": "<status>" }`
@@ -40,7 +33,7 @@ computer, other).
 
 ## About this copy
 
-- It's generated from our private repository (commit `aaca867`) by a script that copies the
+- It's generated from our private repository (commit `36dbd56`) by a script that copies the
   redirect Worker and its shared helpers. Only the import paths differ, and the test helper
   creates just the scan-count table.
 - An honest limit: from outside, you can't prove this exact code is what's running on
